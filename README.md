@@ -33,11 +33,11 @@ I like Agile methodologies and object-oriented software design.
 # 📩 Latest Tech Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Code Smell 323 - Harness-Driven Superclass](https://dev.to/mcsee/code-smell-323-harness-driven-superclass-24fo)
 - [AI Coding Tip 042 - Stop AI Cowboy Vibe Coding](https://dev.to/mcsee/ai-coding-tip-042-stop-ai-cowboy-vibe-coding-4mcp)
 - [The Manager Who Doesn&#39;t Use AI Has Already Lost: Soft Skills](https://dev.to/mcsee/the-manager-who-doesnt-use-ai-has-already-lost-soft-skills-8h4)
 - [The Manager Who Doesn&#39;t Use AI Has Already Lost: Hard Skills](https://dev.to/mcsee/the-manager-who-doesnt-use-ai-has-already-lost-hard-skills-25c0)
 - [Code Smell 322 - Request Data in Long-Lived Variables &lpar;PHP Vulnerability&rpar;](https://dev.to/mcsee/code-smell-322-request-data-in-long-lived-variables-php-vulnerability-247f)
-- [AI Coding Tip 041 - Turn Every Review Finding Into a Rule](https://dev.to/mcsee/ai-coding-tip-041-turn-every-review-finding-into-a-rule-5076)
 <!-- BLOG-POST-LIST:END -->
 
 # Do's:
