@@ -33,11 +33,11 @@ I like Agile methodologies and object-oriented software design.
 # 📩 Latest Tech Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [AI Coding Tip 045 - Don&#39;t Let the AI Repeat Our Billion Dollar Mistake](https://dev.to/mcsee/ai-coding-tip-045-dont-let-the-ai-repeat-our-billion-dollar-mistake-4dj3)
 - [AI Coding Tip 044 - Make Your Spec Executable](https://dev.to/mcsee/ai-coding-tip-044-make-your-spec-executable-443d)
 - [AI Coding Tip 043 - Stop Speeding Up the Wrong Step](https://dev.to/mcsee/ai-coding-tip-043-stop-speeding-up-the-wrong-step-19fp)
 - [Code Smell 323 - Harness-Driven Superclass](https://dev.to/mcsee/code-smell-323-harness-driven-superclass-24fo)
 - [AI Coding Tip 042 - Stop AI Cowboy Vibe Coding](https://dev.to/mcsee/ai-coding-tip-042-stop-ai-cowboy-vibe-coding-4mcp)
-- [The Manager Who Doesn&#39;t Use AI Has Already Lost: Soft Skills](https://dev.to/mcsee/the-manager-who-doesnt-use-ai-has-already-lost-soft-skills-8h4)
 <!-- BLOG-POST-LIST:END -->
 
 # Do's:
