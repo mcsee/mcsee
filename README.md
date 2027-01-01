@@ -25,7 +25,7 @@ I like Agile methodologies and object-oriented software design.
 - 👯 I’m looking to collaborate on Software Desing, teaching, Singleton extinction :japanese_goblin:
 - 🤔 I’m looking for help with Mentoring, Object Oriented Design
 - 💬 Ask me about OOP, TDD, BDD
-- 📫 How to reach me: [twitter.com/mcsee1](https://twitter.com/mcsee1)
+- 📫 How to reach me: [x.com/mcsee1](https://x.com/mcsee1)
 - 😄 Pronouns: He/Him 
 
 # 📩 Latest Tech Articles
