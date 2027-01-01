@@ -33,11 +33,11 @@ I like Agile methodologies and object-oriented software design.
 # 📩 Latest Tech Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Code Smell 324 - Never Trust Vim With a Text File](https://dev.to/mcsee/code-smell-324-never-trust-vim-with-a-text-file-33ei)
 - [AI Coding Tip 047 - Make the AI Show Its Proof](https://dev.to/mcsee/ai-coding-tip-047-make-the-ai-show-its-proof-5a72)
 - [AI Coding Tip 046 - Translate the AI&#39;s Alien Language](https://dev.to/mcsee/ai-coding-tip-046-translate-the-ais-alien-language-21ka)
 - [AI Coding Tip 045 - Don&#39;t Let the AI Repeat Our Billion Dollar Mistake](https://dev.to/mcsee/ai-coding-tip-045-dont-let-the-ai-repeat-our-billion-dollar-mistake-4dj3)
 - [AI Coding Tip 044 - Make Your Spec Executable](https://dev.to/mcsee/ai-coding-tip-044-make-your-spec-executable-443d)
-- [AI Coding Tip 043 - Stop Speeding Up the Wrong Step](https://dev.to/mcsee/ai-coding-tip-043-stop-speeding-up-the-wrong-step-19fp)
 <!-- BLOG-POST-LIST:END -->
 
 # Do's:
