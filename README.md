@@ -2,15 +2,13 @@
 
 ### Hi Everyone! 👋
 
-I am Lic. Maximiliano Contieri.
+I am Lic. Maximiliano Contieri. 
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=mcsee&count_private=true&theme=onedark)](https://github.com/mcsee/github-readme-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mcsee&count_private=true&theme=onedark&langs_count=10)](https://github.com/mcsee/github-readme-stats)
+[![CoderCard for @Maxi Contieri](https://coderlegion.com/codercard/Maxi+Contieri.svg)](https://coderlegion.com/user/Maxi+Contieri?ref=369&utm_source=codercard&utm_medium=embed)
 
 * * *
 
-![Twitter Follow](https://img.shields.io/twitter/follow/mcsee1?style=social)
+![X Follow](https://img.shields.io/twitter/follow/mcsee1?style=social)
 
 [Bluesky](https://bsky.app/profile/maximilianocontieri.com)
 
